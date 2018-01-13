@@ -1,4 +1,5 @@
 Example from Wii:
+
 ```
 POST /cgi-bin/check.cgi HTTP/1.1
 Host: mtw.rc24.xyz
@@ -14,6 +15,7 @@ mlchkid=MLCHKID&chlng=CHALLENGE
 - `chlng` is a challenge. Why Nintendo wants the server to solve a challenge is a really good question, usually it's the other way around. This has not yet been figured out, and RiiConnect24 released an IOS patch to null out this check.
 
 Example from server in response:
+
 ```
 HTTP/1.1 200 OK
 Content-Type: text/plain;charset=utf-8

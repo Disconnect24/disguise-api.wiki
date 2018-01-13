@@ -1,4 +1,5 @@
 Example from Wii. The following is a single mail sent to multiple recipients with a Mii.
+
 ```
 POST /cgi-bin/send.cgi HTTP/1.1
 Host: mtw.rc24.xyz

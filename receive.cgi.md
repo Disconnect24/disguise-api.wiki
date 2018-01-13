@@ -1,4 +1,5 @@
 Example from Wii:
+
 ```
 POST /cgi-bin/receive.cgi HTTP/1.1
 Host: mtw.rc24.xyz
@@ -13,6 +14,7 @@ mlid=wFRIEND_CODE&passwd=PASSWD&maxsize=1578040
 - `maxsize` is the max amount of bytes of mail the server should send. Anything exceeding this limit provides errors.
 
 Example response from server:
+
 ```
 HTTP/1.1 200 OK
 Content-Type: multipart/mixed; boundary=BoundaryForDLYmdHi/9976884
