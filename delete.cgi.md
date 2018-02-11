@@ -15,6 +15,8 @@ Server:
 ```
 cd=100
 msg=Success.
-delnum=10
+deletenum=10
+rcv.interval=5
 ```
-- `delnum` is somewhat confusing... it's unknown if the server just repeats what the Wii says, how many messages were actually deleted, etc.. the Wii doesn't seem to care though.
+- `deletenum` is somewhat confusing... it's unknown if the server just repeats what the Wii says, how many messages were actually deleted, etc.. the Wii doesn't seem to care though.
+- `rcv.interval` is similar to [[check.cgi]]'s interval.
