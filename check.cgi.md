@@ -32,5 +32,5 @@ mail.flag=PhGlUTvXPQmgwzArwOWPUfXrlmgtNKLTE
 interval=10
 ```
 - `res` is the response to the challenge. The string in the above example isn't a valid response, it's actually the challenge's hmac. Same length, I just made it up.
-- `flag` is if the Wii should continue to POST [receive.cgi](https://github.com/RiiConnect24/Mail-Go/wiki/receive.cgi). If the flag is anything but 0, it'll continue. If it's 0, the Wii will stop.
-- `interval` is the amount the Wii should repeat this process again. See also, `X-Wii-Mail-Check-Span` and `X-Wii-Mail-Download-Span`.
+- `flag` is if the Wii should continue to POST [[receive.cgi]]. If the flag is anything but 0, it'll continue. If it's 0, the Wii will stop.
+- `interval` is the amount the Wii should repeat this process again. See also, `X-Wii-Mail-Check-Span` and `X-Wii-Mail-Download-Span` at [the header documentation](https://github.com/Disconnect24/wiki/wiki/Mail-System).
